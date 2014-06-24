@@ -32,15 +32,15 @@ The initialization contains three parts:
 
 1. LEDs initialization 
 
-First we need to obtain the GPIO base address. 
+    First we need to obtain the GPIO base address. 
 
-`unsigned long ulGPIOBaseAddress = __builtin_arc_lr(PERIPHERAL_BASE_ADDRESS) + GPIO_BASE_ADDR;`
+    `unsigned long ulGPIOBaseAddress = __builtin_arc_lr(PERIPHERAL_BASE_ADDRESS) + GPIO_BASE_ADDR;`
 
-The ulGPIOBaseAddress contains the GPIO base address.
+    The ulGPIOBaseAddress contains the GPIO base address.
 
-`LEDs_Init(ulGPIOBaseAddress);`
+    `LEDs_Init(ulGPIOBaseAddress);`
 
-The second, we need to setup GPIO as LEDs. So the LEDs_Init() setups the output direction for GPIO and clear LEDs. Please make sure that 1 in data register means the LED is off (inverted control). 
+    The second, we need to setup GPIO as LEDs. So the LEDs_Init() setups the output direction for GPIO and clear LEDs. Please make sure that 1 in data register means the LED is off (inverted control). 
 
 2. IRQ controller initialization 
 
