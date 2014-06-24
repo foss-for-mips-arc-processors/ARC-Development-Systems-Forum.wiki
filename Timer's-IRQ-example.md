@@ -44,13 +44,17 @@ The initialization contains three parts:
 
 2. IRQ controller initialization 
 
-First we need disable all interrupts before working with IRQ. Of course most of operations are atomic but this is good practice and allows avoid any possible issues. 
+    First we need disable all interrupts before working with IRQ. Of course most of operations are atomic but this is good practice and allows avoid any possible issues. 
+    
+    `__builtin_arc_clri();`
 
-`	__builtin_arc_clri();`
+    Second, setup IRQ handler dynamic. If the IVT locates in writable memory, the handler may be set dynamic in application flow. Otherwise the handler should be hard-coded in the IVT. Helper function _setvecti() set handler for desired IRQ number.
 
-Second, setup IRQ handler dynamic. If the IVT locates in writable memory, the handler may be set dynamic in application flow. Otherwise the handler should be hard-coded in the IVT. Helper function _setvecti() set handler for desired IRQ number.
+    `_setvecti(16, IRQ_Timer0);`
 
-`	_setvecti(16, IRQ_Timer0);`
+    `_setvecti(17, IRQ_Timer1);`
 
-`	_setvecti(17, IRQ_Timer1);`
+    Third, after all configurations (include LEDs and timers), we should enable interrupts and set the level of sensitive. The timers in EMSK 1.0 and 1.1 have levels 0 and 1, so it is enough to set sensitive to 2.
 
+    `__builtin_arc_seti(ENABLE_INTERRUPTS | 2);`
+ 
