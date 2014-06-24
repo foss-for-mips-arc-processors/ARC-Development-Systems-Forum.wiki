@@ -32,10 +32,25 @@ The initialization contains three parts:
 
 1. LEDs initialization 
 
+First we need to obtain the GPIO base address. 
+
 `unsigned long ulGPIOBaseAddress = __builtin_arc_lr(PERIPHERAL_BASE_ADDRESS) + GPIO_BASE_ADDR;`
 
 The ulGPIOBaseAddress contains the GPIO base address.
 
 `LEDs_Init(ulGPIOBaseAddress);`
 
-The LEDs_Init() setups the output direction for GPIO and clear LEDs. Please make sure that 1 in data register means the LED is off (inverted control). 
+The second, we need to setup GPIO as LEDs. So the LEDs_Init() setups the output direction for GPIO and clear LEDs. Please make sure that 1 in data register means the LED is off (inverted control). 
+
+2. IRQ controller initialization 
+
+First we need disable all interrupts before working with IRQ. Of course most of operations are atomic but this is good practice and allows avoid any possible issues. 
+
+`	__builtin_arc_clri();`
+
+Second, setup IRQ handler dynamic. If the IVT locates in writable memory, the handler may be set dynamic in application flow. Otherwise the handler should be hard-coded in the IVT. Helper function _setvecti() set handler for desired IRQ number.
+
+`	_setvecti(16, IRQ_Timer0);`
+
+`	_setvecti(17, IRQ_Timer1);`
+
