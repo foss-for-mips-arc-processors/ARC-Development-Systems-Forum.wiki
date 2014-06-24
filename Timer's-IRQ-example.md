@@ -73,3 +73,44 @@ Main infinite loop writes current timer counter value (variable `gn_TimerCount`)
 
     while(1){ LEDs_Write(ulGPIOBaseAddress, ~gn_TimerCount);}
 
+### Interrupt handlers
+The timer's interrupt handlers are similar and have only one difference. The timer's 0 handler decrements `gn_TimerCount`. Otherwise timer's 1 handler increments `gn_TimerCount`.
+The interrupt handler in opposite regular function uses special attribute in declaration:
+
+    void IRQ_Timer0(void) __attribute__ ((interrupt ("ilink")));
+    void IRQ_Timer1(void) __attribute__ ((interrupt ("ilink")));
+
+Thus compiler insert special prologue (interrupt entry code) and epilog (interrupt exit code). 
+
+The interrupt handler for timer should clear pending flag inside handler. Otherwise the handler will be called after exit immediately.
+    
+    unsigned int t_ctrl = __builtin_arc_lr(TIMER0_CONTROL);
+    t_ctrl &= ~TIMER_CONTROL_IP;//clear IP bit
+    __builtin_arc_sr(t_ctrl, TIMER0_CONTROL);
+
+After that handler increments or decrements the `gn_TimerCount`.
+
+### Start-up code
+The start-up code contains following major parts:
+
+1. IVT table
+
+2. Minimalistic start-up. It initialize stack pointer (SP) and global pointer (GP) 
+
+        mov gp, @__SDATA_BEGIN__
+        mov sp, @__stack_top 
+
+    And jump to the `main`.
+
+3. Default handlers for exceptions and interrupts. The handler halts CPU
+          
+        _exit_halt:
+            ; r0 contains exit code
+            flag 0x01 ; halt CPU
+            nop
+            nop
+            nop
+            j @_exit_halt
+            nop
+ 
+
