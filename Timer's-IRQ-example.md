@@ -26,3 +26,16 @@ This example demonstrates the Timer's IRQ handling on EMSK board
  * setvect.h -- support header for setvect.c
  * test.c -- the test application
 
+## Application flow
+### Initialization
+The initialization contains three parts:
+
+1. LEDs initialization 
+
+`unsigned long ulGPIOBaseAddress = __builtin_arc_lr(PERIPHERAL_BASE_ADDRESS) + GPIO_BASE_ADDR;`
+
+The ulGPIOBaseAddress contains the GPIO base address.
+
+`LEDs_Init(ulGPIOBaseAddress);`
+
+The LEDs_Init() setups the output direction for GPIO and clear LEDs. Please make sure that 1 in data register means the LED is off (inverted control). 
