@@ -34,11 +34,11 @@ The initialization contains three parts:
 
     First we need to obtain the GPIO base address. 
 
-    `unsigned long ulGPIOBaseAddress = __builtin_arc_lr(PERIPHERAL_BASE_ADDRESS) + GPIO_BASE_ADDR;`
+        ulGPIOBaseAddress = __builtin_arc_lr(PERIPHERAL_BASE_ADDRESS) + GPIO_BASE_ADDR;
 
     The ulGPIOBaseAddress contains the GPIO base address.
 
-    `LEDs_Init(ulGPIOBaseAddress);`
+        LEDs_Init(ulGPIOBaseAddress);
 
     The second, we need to setup GPIO as LEDs. So the LEDs_Init() setups the output direction for GPIO and clear LEDs. Please make sure that 1 in data register means the LED is off (inverted control). 
 
@@ -46,15 +46,30 @@ The initialization contains three parts:
 
     First we need disable all interrupts before working with IRQ. Of course most of operations are atomic but this is good practice and allows avoid any possible issues. 
     
-    `__builtin_arc_clri();`
+        __builtin_arc_clri();
 
     Second, setup IRQ handler dynamic. If the IVT locates in writable memory, the handler may be set dynamic in application flow. Otherwise the handler should be hard-coded in the IVT. Helper function _setvecti() set handler for desired IRQ number.
 
-    `_setvecti(16, IRQ_Timer0);`
+        _setvecti(16, IRQ_Timer0);
+        _setvecti(17, IRQ_Timer1);
 
-    `_setvecti(17, IRQ_Timer1);`
+    Also we configure hardware to store and restore all possible registers automatically. 
+
+        __builtin_arc_sr(AUX_IRQ_CTRL_SAVE_ALL, AUX_IRQ_CTRL);
 
     Third, after all configurations (include LEDs and timers), we should enable interrupts and set the level of sensitive. The timers in EMSK 1.0 and 1.1 have levels 0 and 1, so it is enough to set sensitive to 2.
 
-    `__builtin_arc_seti(ENABLE_INTERRUPTS | 2);`
+        __builtin_arc_seti(ENABLE_INTERRUPTS | 2);
  
+3. Timers initialization
+   We need to set limit, enable timer's interrupt and reset counter. User can chose the timer by changing the `TIMER_NUMBER` if the design supports multiple timers. 
+
+        __builtin_arc_sr(0x1FFFFF, TIMER0_LIMIT);//set limit
+        __builtin_arc_sr(TIMER_CONTROL_IE, TIMER0_CONTROL);//enable interrupt
+        __builtin_arc_sr(0x00, TIMER0_COUNT);//reset counter
+
+### Main loop
+Main infinite loop writes current timer counter value (variable `gn_TimerCount`) to LEDs. Thus LEDs represents 9-bit binary value of counter.
+
+    while(1){ LEDs_Write(ulGPIOBaseAddress, ~gn_TimerCount);}
+
