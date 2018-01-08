@@ -3,17 +3,17 @@ Welcome to the ARC-Development-Systems-Forum wiki!
 
 # Table of Contents
 
-### [Development Platforms for ARC EM Processors](#Development-Platforms-for-ARC-EM-Processors) 
+### [Development Platforms for ARC EM Processors](#development-platforms-for-arc-em-processors) 
 
-#### 	[ARC EM Starter Kit](#ARC-EM-Starter-Kit)
+#### 	[ARC EM Starter Kit](#arc-em-starter-kit)
 
-#### 	[ARC AXS101 Software Development Platform](#ARC-AXS101-Software-Development-Platform)
+#### 	[ARC AXS101 Software Development Platform](#arc-axs101-software-development-platform)
 
-### [Development Platforms for ARC HS Processors](#Development-Platforms-for-ARC-HS-Processors)
+### [Development Platforms for ARC HS Processors](#development-platforms-for-arc-hs-processors)
 
-#### 	[ARC HS Development Kit](#ARC-HS-Development-Kit)
+#### 	[ARC HS Development Kit](#arc-hs-development-kit)
 
-#### 	[ARC AXS103 Software Development Platform](#ARC-AXS103-Software-Development-Platform)
+#### 	[ARC AXS103 Software Development Platform](#arc-axs103-software-development-platform)
 
 ​	
 
