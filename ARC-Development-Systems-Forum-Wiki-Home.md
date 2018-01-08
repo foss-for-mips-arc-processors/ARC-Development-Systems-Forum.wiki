@@ -3,7 +3,7 @@ Welcome to the ARC-Development-Systems-Forum wiki!
 
 # Table of Contents
 
-### [Development Platforms for ARC EM Processors](#development-platforms-for-arc-em-processors) 
+### [Development Platforms for ARC EM Processors](#development-platforms-for-arc-em-processors-1) 
 
 #### 	[ARC EM Starter Kit](#arc-em-starter-kit)
 
