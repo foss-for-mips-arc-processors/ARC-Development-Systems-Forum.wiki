@@ -1,7 +1,6 @@
 Welcome to the ARC-Development-Systems-Forum wiki!
 
 
-
 # Table of Contents
 
 ### [Development Platforms for ARC EM Processors](#Development-Platforms-for-ARC-EM-Processors) 
@@ -16,7 +15,7 @@ Welcome to the ARC-Development-Systems-Forum wiki!
 
 #### 	[ARC AXS103 Software Development Platform](#ARC-AXS103-Software-Development-Platform)
 
-​		
+​	
 
 # Development Platforms for ARC EM Processors
 
