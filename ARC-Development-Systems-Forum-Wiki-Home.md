@@ -3,7 +3,7 @@ Welcome to the ARC-Development-Systems-Forum wiki!
 
 # Table of Contents
 
-### [Development Platforms for ARC EM Processors](#development-platforms-for-arc-em-processors-1) 
+### [Development Platforms for ARC EM Processors](#development-platforms-for-arc-em-processors-1)
 
 #### [ARC EM Starter Kit](#arc-em-starter-kit-1)
 
@@ -15,7 +15,7 @@ Welcome to the ARC-Development-Systems-Forum wiki!
 
 #### [ARC AXS103 Software Development Platform](#arc-axs103-software-development-platform-1)
 
-​	
+​
 
 # Development Platforms for ARC EM Processors
 
@@ -46,8 +46,8 @@ The development board is based on a Xilinx Spartan®-6 LX150 FPGA and supports a
 
 ### Software
 
-- [embarc Open Software Platform](https://github.com/foss-for-synopsys-dwc-arc-processors/embarc_osp/releases) 
-- More [Free Open Source Software](https://embarc.org/iot.html) for DesignWare ARC EM Processors 
+- [embarc Open Software Platform](https://github.com/foss-for-synopsys-dwc-arc-processors/embarc_osp/releases)
+- More [Free Open Source Software](https://embarc.org/iot.html) for DesignWare ARC EM Processors
 
 ### How to order
 
@@ -55,19 +55,19 @@ The boards can be [ordered online](https://www.synopsys.com/apps/arc-em/) from t
 
 ### Support
 
-- [Ask a question, report a bug or request an enhancement](Reporting-a-bug) 
+- [Ask a question, report a bug or request an enhancement](Reporting-a-bug)
 
 
 
 
 
-## ARC AXS101 Software Development Platform 
+## ARC AXS101 Software Development Platform
 
 ![AXS101 Software Development Platform](images/arc_axs101_sdp.jpg)
 
 ### Overview
 
-The ARC AXS101 Software Development Platform, which includes the AXC001 CPU Card hardware, has an ARC Processor IC with a total of four ARC CPUs that allow processor operation at the following target speeds: 
+The ARC AXS101 Software Development Platform, which includes the AXC001 CPU Card hardware, has an ARC Processor IC with a total of four ARC CPUs that allow processor operation at the following target speeds:
 
 - ARC 770D33 - 800 MHz
 - ARC 625D/AS221BD33 – 600 MHz
@@ -83,8 +83,8 @@ The ARC Processor IC also includes audio peripherals and 128 kByte of on-chip SR
 
 ### Software
 
-- [Prebuilt Linux Distribution for AXS101 Software Development Platform](https://github.com/foss-for-synopsys-dwc-arc-processors/buildroot/releases/tag/arc-2016.02-rc2) 
-- More [Free Open Source Software](https://embarc.org/linux.html) for DesignWare ARC HS Processors 
+- [Prebuilt Linux Distribution for AXS101 Software Development Platform](https://github.com/foss-for-synopsys-dwc-arc-processors/buildroot/releases/tag/arc-2016.02-rc2)
+- More [Free Open Source Software](https://embarc.org/linux.html) for DesignWare ARC HS Processors
 
 ### How to order
 
@@ -92,7 +92,7 @@ The boards can be [ordered online](https://www.synopsys.com/cgi-bin/dwarcsdp/req
 
 ### Support
 
-- [Ask a question, report a bug or request an enhancement](Reporting-a-bug) 
+- [Ask a question, report a bug or request an enhancement](Reporting-a-bug)
 
 
 
@@ -114,17 +114,17 @@ The ARC HSDK features 256 kByte of on-chip SRAM and 4 GByte of DDR3-SDRAM. The s
 
 ### Software
 
-- [Prebuilt Linux Distribution for ARC HSDK Platform](https://github.com/foss-for-synopsys-dwc-arc-processors/buildroot/releases) 
-- [embarc Open Software Platform](https://github.com/foss-for-synopsys-dwc-arc-processors/embarc_osp/releases) 
-- More [Free Open Source Software](https://embarc.org/linux.html) for DesignWare ARC HS Processors 
+- [Prebuilt Linux Distribution for ARC HSDK Platform](https://github.com/foss-for-synopsys-dwc-arc-processors/buildroot/releases)
+- [embarc Open Software Platform](https://github.com/foss-for-synopsys-dwc-arc-processors/embarc_osp/releases)
+- More [Free Open Source Software](https://embarc.org/linux.html) for DesignWare ARC HS Processors
 
 ### How to order
 
-- The boards can be [ordered online](https://www.synopsys.com/apps/arc-hs/) from the Synopsys web site.
+- The boards can be [ordered online](https://www.synopsys.com/apps/arc-shopping-cart/) from the Synopsys web site.
 
 ### Support
 
-- [Ask a question, report a bug or request an enhancement](Reporting-a-bug) 
+- [Ask a question, report a bug or request an enhancement](Reporting-a-bug)
 
 
 
@@ -136,7 +136,7 @@ The ARC HSDK features 256 kByte of on-chip SRAM and 4 GByte of DDR3-SDRAM. The s
 
 ### Overview
 
-The ARC AXS103 Software Development Platform includes the AXC003 CPU Card and supports the ARC HS34, HS36 and HS38 processors. It allows processor operation at the following speeds: 
+The ARC AXS103 Software Development Platform includes the AXC003 CPU Card and supports the ARC HS34, HS36 and HS38 processors. It allows processor operation at the following speeds:
 
 - ARC HS34/HS36 - 100 MHz
 - ARC HS38x2 (dual core) - 100 MHz
@@ -151,9 +151,9 @@ The ARC AXC003 CPU card contains 256 kByte of on-chip SRAM and features 1 GByte 
 
 ### Software
 
-- [Prebuilt Linux Distribution for ARC AXS103 Software Development Platform](https://github.com/foss-for-synopsys-dwc-arc-processors/buildroot/releases/tag/arc-2016.02-rc2) 
-- [embarc Open Software Platform](https://github.com/foss-for-synopsys-dwc-arc-processors/embarc_osp/releases) 
-- More [Free Open Source Software](https://embarc.org/linux.html) for DesignWare ARC HS Processors 
+- [Prebuilt Linux Distribution for ARC AXS103 Software Development Platform](https://github.com/foss-for-synopsys-dwc-arc-processors/buildroot/releases/tag/arc-2016.02-rc2)
+- [embarc Open Software Platform](https://github.com/foss-for-synopsys-dwc-arc-processors/embarc_osp/releases)
+- More [Free Open Source Software](https://embarc.org/linux.html) for DesignWare ARC HS Processors
 
 ### How to order
 
