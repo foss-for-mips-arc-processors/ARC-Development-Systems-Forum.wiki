@@ -35,8 +35,6 @@ Include details about your configuration and development environment:
 * **Provide name and version of the OS and toolchain you are using**
 * **Provide hardware board and arc core you are using**
 
-#### [Template For Submitting Bug Reports](ISSUE_TEMPLATE.md)
-
 ### Requesting Enhancements
 
 This section guides you through submitting enhancement requests for ARC Development Systems, either new features or minor improvements to existing functionality. Following these guidelines helps maintainers and the community understand your suggestion :pencil: and find related suggestions :mag_right:.
@@ -51,5 +49,3 @@ Enhancement suggestions are tracked as [GitHub issues](https://guides.github.com
 * **Provide a step-by-step description of the suggested enhancement** in as many details as possible.
 * **Describe the current behavior** and **explain which behavior you expected to see instead** and why.
 * **Explain why this enhancement would be useful** to most users and isn't something that already existed as similar feature.
-
-#### [Template For Submitting Enhancement Suggestions](ISSUE_TEMPLATE.md)
