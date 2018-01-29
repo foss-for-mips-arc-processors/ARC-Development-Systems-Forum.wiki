@@ -111,7 +111,7 @@ The ARC HSDK features 256 kByte of on-chip SRAM and 4 GByte of DDR3-SDRAM. The s
 ### Documentation
 
 - [ARC HS Development Platform v1.0 - User Guide](docs/ARC_HSDK_User_Guide.pdf)
-- [Prebuilt Linux Distribution for HSDK - Release Notes](https://github.com/foss-for-synopsys-dwc-arc-processors/buildroot/releases/tag/arc-2017.11-hsdk-rc1)
+- [Prebuilt Linux Distribution for HSDK - Release Notes](https://github.com/foss-for-synopsys-dwc-arc-processors/buildroot/releases/tag/arc-2017.11-hsdk-release)
 - [U-Boot for HSDK Command Reference](https://github.com/foss-for-synopsys-dwc-arc-processors/linux/wiki/U-Boot-HSDK-Command-Reference)
 
 ### Software
