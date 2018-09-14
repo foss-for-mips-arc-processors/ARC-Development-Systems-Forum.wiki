@@ -25,7 +25,7 @@ Welcome to the ARC-Development-Systems-Forum wiki!
 
 ### Overview
 
-![ARC IoT Development Kit](images/arc_iot_dev_kit2.png)
+![ARC IoT Development Kit](https://github.com/foss-for-synopsys-dwc-arc-processors/foss-for-synopsys-dwc-arc-processors.github.io/blob/master/images/arc_iot_dev_kit2.png)
 
 The DesignWare® ARC® IoT Development Kit includes a silicon implementation of the ARC EM9D-based ARC Data Fusion IP Subsystem running at 144 MHz on SMIC’s 55-nm, ultra-low power process. The SoC also integrates a wide range of common peripheral interfaces, on-board Bluetooth low-energy module for wireless connectivity and a 9-axis (gyro, accelerometer and compass) sensor for wearables and other IoT applications.
 
