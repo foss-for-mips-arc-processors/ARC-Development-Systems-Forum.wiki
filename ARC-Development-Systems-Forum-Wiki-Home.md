@@ -5,6 +5,8 @@ Welcome to the ARC-Development-Systems-Forum wiki!
 
 ### [Development Platforms for ARC EM Processors](#development-platforms-for-arc-em-processors-1)
 
+#### [ARC IoT Development Kit](#arc-iot-dev-kit-1)
+
 #### [ARC EM Starter Kit](#arc-em-starter-kit-1)
 
 #### [ARC AXS101 Software Development Platform](#arc-axs101-software-development-platform-1)
@@ -18,6 +20,57 @@ Welcome to the ARC-Development-Systems-Forum wiki!
 ​
 
 # Development Platforms for ARC EM Processors
+
+## ARC IoT Development Kit
+
+### Overview
+
+![ARC IoT Development Kit](images/arc_iot_dev_kit2.png)
+
+The DesignWare® ARC® IoT Development Kit includes a silicon implementation of the ARC EM9D-based ARC Data Fusion IP Subsystem running at 144 MHz on SMIC’s 55-nm, ultra-low power process. The SoC also integrates a wide range of common peripheral interfaces, on-board Bluetooth low-energy module for wireless connectivity and a 9-axis (gyro, accelerometer and compass) sensor for wearables and other IoT applications.
+
+The ARC IoT Development Kit is further extensible through available Arduino, mikroBus and Pmod connectors.
+
+The ARC IoT Development Kit includes the following features:
+- ARC IoT SoC
+  - 144 MHz EM9D Processor based Data Fusion Subsystem
+  - 256KB Closely Coupled Memory for instructions
+  - 128KB Closely Coupled Memory for data
+  - 32KB X-Memory
+  - 32KB Y-Memory
+- Rich set of peripherals including USB 2.0 OTG, SDIO (x2), SPI, I2C, UART, I3C, RTC,ADC and PWM
+- Memory and Storage
+  - 128KB SRAM
+  - 256KB eFLASH
+  - 2MB SPI Flash (x2)
+- Interfaces and Modules
+  - USB2.0 OTG port
+	- USB Data port (JTAG/UART)
+	- Micro-SD Card
+	- 9D Sensor
+	- Bluetooth Low-Energy module
+	- ADC (16 channels)
+	- JTAG
+	- Power Management IC
+
+### Documentation
+
+- [ARC IoT Development Kit  - User Guide](docs/EM_Starter_Kit_User_Guide.pdf)
+- [ARC IoT Development Kit  - Release Notes](docs/EM_Starter_Kit_Release_Notes.pdf)
+
+### Software
+
+- [embarc Open Software Platform](https://github.com/foss-for-synopsys-dwc-arc-processors/embarc_osp/releases)
+- More [Free Open Source Software](https://embarc.org/iot.html) for DesignWare ARC EM Processors
+
+### How to order
+
+The boards can be [ordered online](https://www.synopsys.com/apps/arc-em/) from the Synopsys web site.
+
+### Support
+
+- [Ask a question, report a bug or request an enhancement](Reporting-a-bug)
+
 
 ## ARC EM Starter Kit
 
@@ -111,7 +164,7 @@ The ARC HSDK features 256 kByte of on-chip SRAM and 4 GByte of DDR3-SDRAM. The s
 ### Documentation
 
 - [ARC HS Development Platform v1.0 - User Guide](docs/ARC_HSDK_User_Guide.pdf)
-- [Prebuilt Linux Distribution for HSDK - Release Notes](https://github.com/foss-for-synopsys-dwc-arc-processors/buildroot/releases/tag/arc-2017.11-hsdk-release)
+- [Prebuilt Linux Distribution for HSDK - Release Notes](https://github.com/foss-for-synopsys-dwc-arc-processors/buildroot/releases/tag/arc-2017.11-hsdk-rc1)
 - [U-Boot for HSDK Command Reference](https://github.com/foss-for-synopsys-dwc-arc-processors/linux/wiki/U-Boot-HSDK-Command-Reference)
 
 ### Software
