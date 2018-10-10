@@ -55,8 +55,7 @@ The ARC IoT Development Kit includes the following features:
 
 ### Documentation
 
-- [ARC IoT Development Kit  - User Guide](docs/EM_Starter_Kit_User_Guide.pdf)
-- [ARC IoT Development Kit  - Release Notes](docs/EM_Starter_Kit_Release_Notes.pdf)
+- [ARC IoT Development Kit  - User Guide](docs/ARC_IoTDK_User_Guide.pdf)
 
 ### Software
 
