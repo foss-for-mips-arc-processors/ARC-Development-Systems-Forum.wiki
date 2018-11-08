@@ -56,6 +56,7 @@ The ARC IoT Development Kit includes the following features:
 ### Documentation
 
 - [ARC IoT Development Kit  - User Guide](docs/ARC_IoTDK_User_Guide.pdf)
+- [embarc Open Software Platform Documentation](https://embarc.org/embarc_osp)
 
 ### Software
 
