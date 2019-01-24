@@ -27,7 +27,7 @@ Welcome to the ARC-Development-Systems-Forum wiki!
 
 ### Overview
 
-![ARC EM Software Development Platform (SDP)](https://github.com/foss-for-synopsys-dwc-arc-processors/foss-for-synopsys-dwc-arc-processors.github.io/blob/master/images/arc_em_sdp.jpg)
+![ARC EM Software Development Platform (SDP)](https://github.com/foss-for-synopsys-dwc-arc-processors/foss-for-synopsys-dwc-arc-processors.github.io/blob/master/images/arc_em_sdp_photo.jpg)
 
 The DesignWare® ARC® EM Software Development Platform (SDP) is a flexible platform for rapid software development on ARC EM processors and subsystems. It is intended to accelerate software development and debug of ARC EM processor-based systems for a wide range of ultra-low power embedded applications such as IoT, sensor fusion, and voice applications.
 
