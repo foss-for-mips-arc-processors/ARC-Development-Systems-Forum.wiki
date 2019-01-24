@@ -5,6 +5,8 @@ Welcome to the ARC-Development-Systems-Forum wiki!
 
 ### [Development Platforms for ARC EM Processors](#development-platforms-for-arc-em-processors-1)
 
+#### [ARC EM Software Development Platform (SDP)](#arc-em-sdp-1)
+
 #### [ARC IoT Development Kit](#arc-iot-dev-kit-1)
 
 #### [ARC EM Starter Kit](#arc-em-starter-kit-1)
@@ -20,6 +22,74 @@ Welcome to the ARC-Development-Systems-Forum wiki!
 ​
 
 # Development Platforms for ARC EM Processors
+
+## ARC EM Software Development Platform (SDP)
+
+### Overview
+
+![ARC EM Software Development Platform (SDP)](https://github.com/foss-for-synopsys-dwc-arc-processors/foss-for-synopsys-dwc-arc-processors.github.io/blob/master/images/arc_em_sdp.jpg)
+
+The DesignWare® ARC® EM Software Development Platform (SDP) is a flexible platform for rapid software development on ARC EM processors and subsystems. It is intended to accelerate software development and debug of ARC EM processor-based systems for a wide range of ultra-low power embedded applications such as IoT, sensor fusion, and voice applications.
+
+The EM SDP includes an FPGA-based hardware board with commonly used peripherals and interfaces for extensibility. Downloadable platform packages containing different hardware configurations enable the board to be programmed with different ARC EM processors and subsystems. The packages also contain the necessary software configuration information for the toolchain and embARC Open Software Platform.
+The development platform is supported by Synopsys’ ARC MetaWare Development Toolkit, which includes a compiler, debugger and libraries optimized for maximum performance with minimal code size. The embARC Open Software Platform (OSP), available online from embARC.org, gives developers online access to device drivers, FreeRTOS, middleware and examples that enables them to quickly start software development for their ARC-based embedded systems.
+
+Key Features
+- Xilinx Kintex-7 XC7K325T-2FBG676C
+- 32 MByte Quad-SPI Flash memory (for configuration and operation)
+- USB-JTAG bridge FT2232H
+- FPGA configuration through:
+  - JTAG
+  - SPI Flash memory
+- SPI Flash configuration through:
+  - JTAG
+  - USB
+- Connectors
+  - Arduino compatible pin headers
+  - MicroBUS compatible pin headers
+  - 3x Pmod compatible pin headers
+  - 50 pin header 2.54mm (40 single-ended IO, 20 differential lanes, variable VCCIO)
+  - Mictor Debug connector
+  - 10 pin Debug connector 2mm
+- 2 x 8 MByte PSRAM IS66WVC4M16EALL
+- 32 MByte User Quad-SPI Flash memory
+- Micro SDcard Socket
+- Wireless module RS9113-NBZ-D1C (Wi-Fi/BT/BLE)
+- 3-axis gyroscope, 3-axis accelerometer, 3-axis magnetometer MPU-9250
+- Stereo Audio Codec MAX9880A
+- 2 x PDM Microphones SPK0641HT4H-1
+- 2 x 3.5mm RCA audio jacks (input/output)
+- 100MHz User Clock Oscillator SiT8008
+- Status LEDs, Power LED
+  - 8 x User LEDs
+  - Reset Buttons
+  - User Button
+  - 2 x 4bit User DIP switches
+- 12V Power Supply
+- 12V fan
+
+### Documentation
+
+- [ARC EM Software Development Platform (SDP)  - User Guide](docs/ARC_EM_SDP_User_Guide.pdf)
+- [embarc Open Software Platform Documentation](https://embarc.org/embarc_osp)
+
+### Software
+
+- [embarc Open Software Platform](https://github.com/foss-for-synopsys-dwc-arc-processors/embarc_osp/releases)
+- More [Free Open Source Software](https://embarc.org/iot.html) for DesignWare ARC EM Processors
+
+### How to order
+
+The boards can be [ordered online](http://www.trenz-electronic.de/DesignWare_ARC_EM) from the Trenz Electronic GmbH web site.
+
+### Platform Packages
+
+The platform packages can be requested [here](https://www.synopsys.com/cgi-bin/dwarcsw/req1.cgi)
+
+### Support
+
+- [Ask a question, report a bug or request an enhancement](Reporting-a-bug)
+
 
 ## ARC IoT Development Kit
 
