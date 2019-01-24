@@ -5,7 +5,7 @@ Welcome to the ARC-Development-Systems-Forum wiki!
 
 ### [Development Platforms for ARC EM Processors](#development-platforms-for-arc-em-processors-1)
 
-#### [ARC EM Software Development Platform (SDP)](#arc-em-sdp-1)
+#### [ARC EM Software Development Platform (SDP)](#arc-em-software-development-platform-sdp-1)
 
 #### [ARC IoT Development Kit](#arc-iot-dev-kit-1)
 
