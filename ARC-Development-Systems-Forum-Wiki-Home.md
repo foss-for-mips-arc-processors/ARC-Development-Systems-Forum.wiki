@@ -17,6 +17,8 @@ Welcome to the ARC-Development-Systems-Forum wiki!
 
 #### [ARC HS Development Kit](#arc-hs-development-kit-1)
 
+#### [ARC HS4xD Development Kit](#arc-hs4xd-development-kit-1)
+
 #### [ARC AXS103 Software Development Platform](#arc-axs103-software-development-platform-1)
 
 ​
@@ -253,6 +255,34 @@ The ARC HSDK features 256 kByte of on-chip SRAM and 4 GByte of DDR3-SDRAM. The s
 
 
 
+## ARC HS4xD Development Kit
+
+![ARC HS4xD Development Kit](images/arc_hsdk-4xd.jpg)
+
+### Overview
+
+The ARC HS4xD Development Kit (HSDK-4xD) Platform supports the ARC HS45D, HS47D and HS48 quad core processors running at 1GHz.
+
+The ARC HSDK features 256 kByte of on-chip SRAM and 4 GByte of DDR3-SDRAM. The software available from Synopsys for the ARC HSDK-4xD includes pre-built SMP Linux image (plus the U-boot bootloader). Code development is made easy using the MetaWare Development Toolkit, MetaWare Lite tools or the ARC GNU Tool Chain.
+
+### Documentation
+
+- [ARC HS4xD Development Platform v1.0 - User Guide](docs/ARC_HSDK_4xD_User_Guide.pdf)
+- [Prebuilt Linux Distribution for HSDK - Release Notes](https://github.com/foss-for-synopsys-dwc-arc-processors/buildroot-demos/releases/tag/hsdk-4xD-rc3)
+- [U-Boot for HSDK Command Reference](https://github.com/foss-for-synopsys-dwc-arc-processors/linux/wiki/Uboot-HSDK-4xD-Command-Reference)
+
+### Software
+
+- [Prebuilt Linux Distribution for ARC HSDK Platform](https://github.com/foss-for-synopsys-dwc-arc-processors/buildroot-demos/releases)
+- More [Free Open Source Software](https://embarc.org/linux.html) for DesignWare ARC HS Processors
+
+### How to order
+
+- The boards can be [ordered online](https://www.synopsys.com/apps/arc-shopping-cart/) from the Synopsys web site.
+
+### Support
+
+- [Ask a question, report a bug or request an enhancement](Reporting-a-bug)
 
 
 ## ARC AXS103 Software Development Platform
