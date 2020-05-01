@@ -268,12 +268,12 @@ The ARC HS4x/HS4xD Development Kit features 256 kByte of on-chip SRAM and 4 GByt
 ### Documentation
 
 - [ARC HS4xD Development Platform v1.0 - User Guide](docs/ARC_HSDK_4xD_User_Guide.pdf)
-- [Prebuilt Linux Distribution for HSDK - Release Notes](https://github.com/foss-for-synopsys-dwc-arc-processors/buildroot-demos/releases/tag/hsdk-4xD-rc3)
-- [U-Boot for HSDK Command Reference](https://github.com/foss-for-synopsys-dwc-arc-processors/linux/wiki/Uboot-HSDK-4xD-Command-Reference)
+- [Prebuilt Linux Distribution for ARC HS4x/HS4xD Development Kit - Release Notes](https://github.com/foss-for-synopsys-dwc-arc-processors/buildroot-demos/releases/tag/hsdk-4xD-rc3)
+- [U-Boot for ARC HS4x/HS4xD Development Kit Command Reference](https://github.com/foss-for-synopsys-dwc-arc-processors/linux/wiki/Uboot-HSDK-4xD-Command-Reference)
 
 ### Software
 
-- [Prebuilt Linux Distribution for ARC HSDK Platform](https://github.com/foss-for-synopsys-dwc-arc-processors/buildroot-demos/releases)
+- [Prebuilt Linux Distribution for ARC HS4x/HS4xD Development Kit](https://github.com/foss-for-synopsys-dwc-arc-processors/buildroot-demos/releases)
 - More [Free Open Source Software](https://embarc.org/linux.html) for DesignWare ARC HS Processors
 
 ### How to order
