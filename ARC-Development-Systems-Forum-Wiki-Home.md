@@ -17,7 +17,7 @@ Welcome to the ARC-Development-Systems-Forum wiki!
 
 #### [ARC HS Development Kit](#arc-hs-development-kit-1)
 
-#### [ARC HS4xD Development Kit](#arc-hs4xd-development-kit-1)
+#### [ARC HS4x/HS4xD Development Kit](#arc-hs4xd-development-kit-1)
 
 #### [ARC AXS103 Software Development Platform](#arc-axs103-software-development-platform-1)
 
@@ -255,15 +255,15 @@ The ARC HSDK features 256 kByte of on-chip SRAM and 4 GByte of DDR3-SDRAM. The s
 
 
 
-## ARC HS4xD Development Kit
+## ARC HS4x/HS4xD Development Kit
 
 ![ARC HS4xD Development Kit](images/arc_hsdk-4xd.jpg)
 
 ### Overview
 
-The ARC HS4xD Development Kit (HSDK-4xD) Platform supports the ARC HS45D, HS47D and HS48 quad core processors running at 1GHz.
+The ARC HS4x/HS4xD Development Kit Platform supports the ARC HS45D, HS47D and HS48 quad core processors running at 1GHz.
 
-The ARC HSDK features 256 kByte of on-chip SRAM and 4 GByte of DDR3-SDRAM. The software available from Synopsys for the ARC HSDK-4xD includes pre-built SMP Linux image (plus the U-boot bootloader). Code development is made easy using the MetaWare Development Toolkit, MetaWare Lite tools or the ARC GNU Tool Chain.
+The ARC HS4x/HS4xD Development Kit features 256 kByte of on-chip SRAM and 4 GByte of DDR3-SDRAM. The software available from Synopsys for the ARC HS4x/HS4xD Development Kit includes pre-built SMP Linux image (plus the U-boot bootloader). Code development is made easy using the MetaWare Development Toolkit, MetaWare Lite tools or the ARC GNU Tool Chain.
 
 ### Documentation
 
