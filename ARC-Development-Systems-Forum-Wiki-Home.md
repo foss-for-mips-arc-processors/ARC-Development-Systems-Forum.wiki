@@ -17,7 +17,7 @@ Welcome to the ARC-Development-Systems-Forum wiki!
 
 #### [ARC HS Development Kit](#arc-hs-development-kit-1)
 
-#### [ARC HS4x/HS4xD Development Kit](#arc-hs4xd-development-kit-1)
+#### [ARC HS4x/HS4xD Development Kit](#arc-hs4xhs4xd-development-kit-1)
 
 #### [ARC AXS103 Software Development Platform](#arc-axs103-software-development-platform-1)
 
